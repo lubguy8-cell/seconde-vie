@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique Simple</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ma Boutique</h1>
+    <button id="btn-panier">Panier (0)</button>
+  </header>
+
+  <main>
+    <h2>Produits en vente</h2>
+    <div id="produits">
+      <!-- Produits générés par JS -->
+    </div>
+  </main>
+
+  <aside id="aside-panier" class="panier">
+    <h3>Panier</h3>
+    <ul id="liste-panier"></ul>
+    <p>Total : <span id="total">0</span> €</p>
+    <button id="btn-fermer">Fermer</button>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
